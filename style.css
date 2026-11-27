@@ -1,0 +1,21 @@
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.resultado {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    grid-template-rows: 100px;
+    grid-gap: 10px;
+}
+
+img:first-child {
+    grid-column: 1 / 3;
+    grid-row: 1 / 3;
+}
+
+img:nth-child(6) {
+    grid-column: 4 / 6;
+}
